@@ -74,7 +74,7 @@ Dashboard Features
   - Add match condition analysis (pitch, venue, opposition)
   - Automate data pipeline using APIs
 
-- Conclusion
+- Conclusion : 
 This project highlights the power of data analytics and visualization in solving real-world problems. By combining structured data modeling with interactive dashboards, it enables objective and insight-driven team selection.
 
 
